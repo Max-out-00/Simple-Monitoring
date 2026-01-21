@@ -11,4 +11,3 @@ Netdata is a lightweight, distributed monitoring agent that provides real-time p
 - **setup.sh** - Installs Netdata monitoring agent
 - **cleanup.sh** - Removes Netdata and cleans up the system
 - **test_dashboard.sh** - Tests and verifies Netdata installation
-
